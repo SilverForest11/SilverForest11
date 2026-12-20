@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm SilverForest11 ☕
 
-<!--
-**SilverForest11/SilverForest11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher. Keep it simple.
 
-Here are some ideas to get you started:
+> Greetings! I'm a graphics programmer. Enjoys writing Haskell. Loves tea. Native Croatian, fluent Romanian. 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- TypeScript, React & Node.js
+- Swift & iOS
+- Java & Kotlin
+- Scala
+- Kotlin
+- Python & PyTorch
+- Dart
+- 🔭 Currently building a game prototype
+- 📍 Based in Edmonton, Canada
+- 🌱 Learning Norwegian and Hindi
+- Loves baking bread
+- Collecting hobbies faster than time
+
+_Cheers!_
